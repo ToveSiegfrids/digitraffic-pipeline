@@ -2,11 +2,11 @@
 
 A data pipline in Databricks that ingests Finnish train data (from the Digitraffic open API) and models it in bronze-, silver- and gold layers. The data is presented in the dashboard.
 
-##What it answers 
+## What it answers 
 - How delayed are trains per operator and day?
 - Where are trains running "right now" (latest known prositions)?
 
-##The architechtue
+## The architechtue
 * Bronze-layer (notebook 01_bronze) contains raw JSON that is incrementally ingested with Auto Loader
 * Silver-layer (notebook 02_silver) contains typed and deduplicated tables; nestled timetable rows are exploded
 * Gold-layer (notebook 03_gold) does the aggregations; delay per operator and latest position per train 
